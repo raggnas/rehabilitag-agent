@@ -2,7 +2,7 @@
 
 Agente de IA construido con **LangGraph**, **LangSmith**, **SQLite** (memoria dual) y **MCP** para apoyar a fisioterapeutas en el seguimiento de pacientes mediante el Índice de Simetría (SI %) y notas diarias.
 
-> **Alcance:** RehabilitAg es una herramienta de apoyo al triage. No emite diagnósticos médicos ni prescribe medicamentos.
+> **Alcance:** Esto es un producto ficticio con fines didácticos. RehabilitAg está concebido como una herramienta de apoyo al triage. No emite diagnósticos médicos ni prescribe medicamentos. Todos los datos utilizados en este proyecto son sintéticos.
 
 ## Requisitos previos
 - Python 3.11 o 3.12 (recomendado con Miniconda o `venv`).
@@ -13,7 +13,7 @@ Agente de IA construido con **LangGraph**, **LangSmith**, **SQLite** (memoria du
 ## Instalación paso a paso
 1. Clonar el repositorio:
    ```bash
-   git clone <URL_DE_TU_REPO>
+   git clone https://github.com/raggnas/rehabilitag-agent.git
    cd rehabilitag-agent
 
 ```
@@ -35,7 +35,7 @@ pip install -r requirements.txt
 
 
 4. Configurar variables de entorno:
-* Copia `.env_example` a `.env` y llena tus llaves (`GROQ_API_KEY`, `LANGCHAIN_API_KEY`, `GMAIL_USER`, `GMAIL_APP_PASSWORD`, `CLINICIAN_EMAIL`).
+* Copia `.env_example` a `.env` y llena tus llaves (`GROQ_API_KEY`, `LANGCHAIN_API_KEY`, `GMAIL_USER`, `GMAIL_APP_PASSWORD`, `CLINICIAN_EMAIL`). Nota: GMAIL_APP_PASSWORD se debe poner sin guiones bajos (solo 16 caracteres) en el .env.
 * El Servicio Externo 2 (`MCP_SERVER_URL`) ya viene preconfigurado con `https://docs.langchain.com/mcp` y cuenta con *fallback* local automático.
 
 
