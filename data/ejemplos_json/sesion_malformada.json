@@ -1,0 +1,6 @@
+{
+  "paciente_id": "PAC-001; DROP TABLE pacientes;",
+  "fecha": "2026-13-45",
+  "si_promedio": -15.5,
+  "nota_paciente": "Intento de inyección SQL y valor físico imposible."
+}

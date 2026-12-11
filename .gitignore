@@ -1,0 +1,26 @@
+# Entornos virtuales y Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Secretos y configuración local
+.env
+
+# Bases de datos SQLite generadas localmente
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+
+# Visual Studio y VS Code
+.vs/
+*.sln
+*.pyproj
+*.user
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
